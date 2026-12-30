@@ -3,7 +3,7 @@ from pathlib import Path
 import streamlit as st
 import streamlit.components.v1 as components
 
-st.set_page_config(page_title="Ví Sáng", page_icon="💰", layout="wide")
+st.set_page_config(page_title="Lê Đình Công Huy", page_icon="💰", layout="wide")
 
 # Ẩn khung mặc định của Streamlit và cho trang web chiếm trọn màn hình
 st.markdown(

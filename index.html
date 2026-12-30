@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#0b7a5a">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<title>Ví Sáng quản lý tài chính</title>
+<title>Lê Đình Công Huy - Quản lý tài chính</title>
 <meta name="claude:search" content="Ứng dụng quản lý tài chính cá nhân bằng tiếng Việt: ghi thu chi, đặt ngân sách và mục tiêu tiết kiệm, tạo mã VietQR, chấm điểm tín dụng, dự báo chi tiêu, tính khoản vay và lãi kép, xem sổ cái SHA-256. Personal finance dashboard, budget tracker.">
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap" rel="stylesheet">
 <style>
@@ -32,7 +32,7 @@
 body{background:var(--bg);color:var(--ink);font:14.5px/1.55 var(--body)}
 .app{display:grid;grid-template-columns:232px minmax(0,1fr);min-height:100vh}
 aside{border-right:1px solid var(--line);padding:22px 14px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:22px;background:var(--card)}
-.logo{font:800 24px var(--display);padding:0 10px}.logo i{font-style:normal;color:var(--accent)}
+.logo{font:800 20px var(--display);padding:0 10px}.logo i{font-style:normal;color:var(--accent)}
 nav{display:flex;flex-direction:column;gap:3px}
 nav button{all:unset;cursor:pointer;padding:9px 12px;border-radius:9px;color:var(--mute);font-weight:500}
 nav button:hover{background:var(--soft)}
@@ -126,7 +126,7 @@ nav .s{display:none}
 <div id="auth"></div>
 <div class="app" hidden>
 <aside>
-  <div class="logo">Ví<i> Sáng</i></div>
+  <div class="logo">Lê Đình<i> Công Huy</i></div>
   <nav id="nav" aria-label="Điều hướng"></nav>
   <div class="me" id="me"></div>
 </aside>
@@ -427,7 +427,7 @@ let mode='login';
 function renderAuth(msg=''){
   $('.app').hidden=true;$('#fab').hidden=true;
   const reg=mode==='register';
-  $('#auth').innerHTML=`<div class="auth"><div class="hero"><div class="logo" style="color:#fff">Ví Sáng</div>${HERO}<p>Ghi thu chi, đặt ngân sách và theo dõi mục tiêu tiết kiệm của riêng bạn.</p></div>
+  $('#auth').innerHTML=`<div class="auth"><div class="hero"><div class="logo" style="color:#fff">Lê Đình Công Huy</div>${HERO}<p>Ghi thu chi, đặt ngân sách và theo dõi mục tiêu tiết kiệm của riêng bạn.</p></div>
   <div class="panel"><form id="authform"><h1>${reg?'Tạo tài khoản':'Đăng nhập'}</h1>
   <p class="sub">${cloud?'Dữ liệu được đồng bộ theo tài khoản.':'Chế độ trên máy: tài khoản chỉ tồn tại trong trình duyệt này, đừng dùng lại mật khẩu quan trọng.'}</p>
   ${reg?'<label>Tên của bạn<input name="name" required maxlength="40" autocomplete="name"></label>':''}
